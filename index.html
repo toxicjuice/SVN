@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVN Architectural Ready-to-Wear</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="script.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased selection:bg-stone-900 selection:text-stone-50">
+
+  <!-- Announcement Bar -->
+  <div class="bg-stone-900 text-stone-50 text-[11px] tracking-[0.2em] uppercase text-center py-2.5 px-4">
+    Collection 07: Monolith Complimentary Worldwide Express Shipping
+  </div>
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-40 bg-stone-50/90 backdrop-blur-md border-b border-stone-200/70">
+    <div class="max-w-7xl mx-auto px-6 md:px-12 h-20 flex items-center justify-between">
+      <nav class="hidden md:flex items-center space-x-8 text-xs uppercase tracking-[0.18em] text-stone-800">
+        <a href="#collection" class="hover:opacity-50 transition-opacity">Shop</a>
+        <a href="#lookbook" class="hover:opacity-50 transition-opacity">Lookbook</a>
+        <a href="#atelier" class="hover:opacity-50 transition-opacity">Atelier</a>
+      </nav>
+
+      <button id="mobile-menu-btn" class="md:hidden text-xs uppercase tracking-[0.18em]">
+        Menu
+      </button>
+
+      <a href="#" class="font-serif text-3xl md:text-4xl tracking-[0.28em] font-medium pl-2">
+        SVN
+      </a>
+
+      <div class="flex items-center space-x-8 text-xs uppercase tracking-[0.18em]">
+        <a href="#newsletter" class="hidden sm:inline hover:opacity-50 transition-opacity">Journal</a>
+        <button id="open-cart-btn" class="hover:opacity-50 transition-opacity flex items-center gap-1.5">
+          <span>Bag</span>
+          <span id="cart-count" class="text-[11px]">(0)</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-stone-50 border-b border-stone-200 px-6 py-6 space-y-4 text-xs uppercase tracking-[0.18em]">
+      <a href="#collection" class="block py-1">Shop Collection</a>
+      <a href="#lookbook" class="block py-1">Lookbook</a>
+      <a href="#atelier" class="block py-1">The Atelier</a>
+      <a href="#newsletter" class="block py-1">Journal</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative h-[88vh] w-full overflow-hidden bg-stone-900">
+    <img src="pics/idiot.jpg"
+      alt="SVN Editorial Campaign" 
+      class="w-full h-full object-cover object-center opacity-80"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-black/15 to-transparent"></div>
+    
+    <div class="absolute inset-0 max-w-7xl mx-auto px-6 md:px-12 flex flex-col justify-end pb-16 md:pb-24 text-stone-50">
+      <p class="text-xs uppercase tracking-[0.25em] mb-3 text-stone-200">Autumn / Winter</p>
+      <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl font-normal tracking-tight leading-[0.95] max-w-3xl mb-8">
+        Form Reduced to Pure Silence.
+      </h1>
+      <div class="flex flex-wrap items-center gap-6">
+        <a href="#collection" class="bg-stone-50 text-stone-900 px-8 py-4 text-xs uppercase tracking-[0.2em] hover:bg-stone-200 transition-colors">
+          Explore Collection 07
+        </a>
+        <a href="#lookbook" class="border border-stone-50/60 text-stone-50 px-8 py-4 text-xs uppercase tracking-[0.2em] hover:bg-stone-50 hover:text-stone-900 transition-colors">
+          View Film & Stills
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Statement -->
+  <section class="py-24 md:py-32 px-6 md:px-12 max-w-4xl mx-auto text-center">
+    <span class="text-[11px] uppercase tracking-[0.25em] text-stone-500 block mb-6">Philosophy</span>
+    <h2 class="font-serif text-3xl md:text-5xl leading-snug font-normal text-stone-900">
+      SVN crafts enduring silhouettes from Japanese milled wools, heavy organic linens, and raw Italian silks that are designed without seasonal expiration.
+    </h2>
+  </section>
+
+  <!-- Curated Collection Grid -->
+  <section id="collection" class="max-w-7xl mx-auto px-6 md:px-12 pb-28">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between border-b border-stone-200 pb-6 mb-12 gap-4">
+      <div>
+        <p class="text-[11px] uppercase tracking-[0.22em] text-stone-500 mb-1">Curated Pieces</p>
+        <h3 class="font-serif text-3xl md:text-4xl">Collection 07</h3>
+      </div>
+      <div class="flex space-x-6 text-xs uppercase tracking-[0.18em] text-stone-600">
+        <button class="text-stone-900 border-b border-stone-900 pb-1">All</button>
+        <button class="hover:text-stone-900 transition-colors pb-1">Outerwear</button>
+        <button class="hover:text-stone-900 transition-colors pb-1">Tailoring</button>
+        <button class="hover:text-stone-900 transition-colors pb-1">Knitwear</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-14">
+      <!-- Product 1 -->
+      <div class="product-card group">
+        <div class="relative aspect-[3/4] bg-stone-100 overflow-hidden mb-4">
+          <img src="cray/svn1.jpg"
+            alt="Structured Flex Shirt" 
+            class="product-img w-full h-full object-cover transition-transform duration-700 ease-out"
+          />
+          <button 
+            onclick="addToCart('Structured Flex Shirt', 890)"
+            class="absolute bottom-4 left-4 right-4 bg-stone-900/95 text-stone-50 py-3 text-[11px] uppercase tracking-[0.2em] opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 hover:bg-black"
+          >
+            Quick Add - $890
+          </button>
+        </div>
+        <div class="flex justify-between items-start text-sm">
+          <div>
+            <h4 class="font-medium text-stone-900">Structured Flex Shirt</h4>
+            <p class="text-stone-500 text-xs mt-0.5">Foreign / Quality Material</p>
+          </div>
+          <span class="text-stone-800">$890</span>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card group">
+        <div class="relative aspect-[3/4] bg-stone-100 overflow-hidden mb-4">
+          <img src="cray/svn2.jpg" 
+            alt="Pleated Cozy Jacket" 
+            class="product-img w-full h-full object-cover transition-transform duration-700 ease-out"
+          />
+          <button 
+            onclick="addToCart('Pleated Cozy Jacket', 420)"
+            class="absolute bottom-4 left-4 right-4 bg-stone-900/95 text-stone-50 py-3 text-[11px] uppercase tracking-[0.2em] opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 hover:bg-black"
+          >
+            Quick Add - $420
+          </button>
+        </div>
+        <div class="flex justify-between items-start text-sm">
+          <div>
+            <h4 class="font-medium text-stone-900">Pleated Cozy Jacket</h4>
+            <p class="text-stone-500 text-xs mt-0.5">Limestone / Light Twill</p>
+          </div>
+          <span class="text-stone-800">$420</span>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card group">
+        <div class="relative aspect-[3/4] bg-stone-100 overflow-hidden mb-4">
+          <img src="cray/svn3.jpg"
+            alt="Sculpted Cashmere Knit" 
+            class="product-img w-full h-full object-cover transition-transform duration-700 ease-out"
+          />
+          <button 
+            onclick="addToCart('Sculpted Cashmere Knit', 540)"
+            class="absolute bottom-4 left-4 right-4 bg-stone-900/95 text-stone-50 py-3 text-[11px] uppercase tracking-[0.2em] opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 hover:bg-black"
+          >
+            Quick Add - $540
+          </button>
+        </div>
+        <div class="flex justify-between items-start text-sm">
+          <div>
+            <h4 class="font-medium text-stone-900">Sculpted Cashmere Knit</h4>
+            <p class="text-stone-500 text-xs mt-0.5">Oatmeal / Grade-A Cashmere</p>
+          </div>
+          <span class="text-stone-800">$540</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Concierge / Contact Grid -->
+  <section id="atelier" class="max-w-7xl mx-auto px-6 md:px-12 pb-28">
+    <div class="border-t border-stone-200 pt-16">
+      <p class="text-[11px] uppercase tracking-[0.22em] text-stone-500 mb-1">Client Concierge</p>
+      <h3 class="font-serif text-3xl md:text-4xl mb-10">Direct Inquiries</h3>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="whatsapp-box p-8 flex flex-col justify-between" id="whatsappBtn" role="button" tabindex="0">
+          <div>
+            <span class="text-[11px] uppercase tracking-[0.2em] opacity-70 block mb-2">WhatsApp Direct</span>
+            <h4 class="font-serif text-2xl mb-1">+234 703 863 6477</h4>
+            <p class="text-xs opacity-75">Private orders, sizing &amp; styling assistance</p>
+          </div>
+          <span class="text-[11px] uppercase tracking-[0.2em] mt-6 inline-block underline underline-offset-4">
+            Start Conversation
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Slide-out Cart Drawer -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-50">
+    <!-- Backdrop -->
+    <div id="cart-backdrop" class="fixed inset-0 bg-black/40 backdrop-blur-xs transition-opacity"></div>
+
+    <!-- Drawer Panel -->
+    <aside class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-[#FAF9F6] text-stone-900 shadow-2xl flex flex-col justify-between p-6 md:p-8 z-10 border-l border-stone-200">
+      <!-- Header -->
+      <div class="flex items-center justify-between border-b border-stone-200 pb-5">
+        <h3 class="font-serif text-2xl">Your Bag</h3>
+        <button id="close-cart-btn" class="text-xs uppercase tracking-[0.2em] text-stone-500 hover:text-stone-900 transition-colors">
+          Close
+        </button>
+      </div>
+
+      <!-- Cart Items (Populated by script.js) -->
+      <div id="cart-items" class="flex-1 overflow-y-auto py-6 space-y-4">
+        <p class="text-sm text-stone-500">Your bag is currently empty.</p>
+      </div>
+
+      <!-- Footer / Subtotal -->
+      <div class="border-t border-stone-200 pt-5 space-y-4">
+        <div class="flex justify-between items-center text-sm">
+          <span class="uppercase tracking-[0.18em] text-xs text-stone-500">Subtotal</span>
+          <span id="cart-subtotal" class="font-medium text-base">$0</span>
+        </div>
+        <p class="text-[11px] text-stone-500">Complimentary worldwide express shipping included.</p>
+        <button class="w-full bg-stone-900 text-stone-50 py-4 text-xs uppercase tracking-[0.2em] hover:bg-black transition-colors">
+          Proceed to Checkout
+        </button>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
